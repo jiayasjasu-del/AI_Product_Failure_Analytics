@@ -1,0 +1,601 @@
+Failure_ID,Brand,Product_Category,Usage_Age_Months,Failure_Mode,Repair_Cost_USD,Customer_Rating,Warranty_Status
+FAIL-00001,Samsung,Smartphone,39,Charging Port Failure,72.68,3.8,Expired
+,Google,Laptop,21,Camera Malfunction,93.88,2.9,0
+FAIL-00003,Asus,Smartphone,24,Button Unresponsive,53.98,2.7,Expired
+FAIL-00004,Xiaomi,Headphones,2,Battery Degradation,132.22,3.3,Under Warranty
+FAIL-00005,HP,Laptop,21,Screen Damage,279.74,4.9,0
+FAIL-00006,Apple,Router,25,Button Unresponsive,193.15,1.5,No
+FAIL-00007,Asus,TV,28,Camera Malfunction,131.21,2.4,Expired
+FAIL-00008,Dell,Laptop,3,Software Crash,149.78,4.1,No
+FAIL-00009,Sony,TV,18,Water Damage,69.65,4.2,Expired
+FAIL-00010,Samsung,Tablet,20,Button Unresponsive,188.79,2.0,Expired
+FAIL-00011,Google,Smartwatch,8,Water Damage,,1.9,Yes
+FAIL-00012,Dell,Laptop,6,Software Crash,140.62,1.7,1
+FAIL-00013,Xiaomi,Tablet,18,Charging Port Failure,130.9,4.2,Under Warranty
+FAIL-00014,Asus,Camera,8,Camera Malfunction,189.52,5.0,0
+FAIL-00015,Xiaomi,Laptop,21,Battery Degradation,29.26,2.4,No
+FAIL-00016,Asus,Laptop,26,Motherboard Failure,120.09,3.7,0
+FAIL-00017,Google,Smartphone,29,Screen Damage,166.82,4.2,False
+,Dell,Camera,33,Overheating,179.57,3.4,True
+FAIL-00019,Google,Tablet,28,Button Unresponsive,141.41,4.3,No
+FAIL-00020,Asus,Smartwatch,23,Overheating,243.65,4.6,1
+FAIL-00021,Google,Smartphone,22,Camera Malfunction,106.2,4.3,1
+FAIL-00022,Dell,Smartwatch,14,Battery Degradation,154.89,4.0,Expired
+FAIL-00023,Xiaomi,Laptop,14,Button Unresponsive,678.27,2.2,Under Warranty
+FAIL-00024,Dell,Camera,42,Software Crash,32.66,2.9,False
+FAIL-00025,Lenovo,TV,32,Speaker Malfunction,59.35,3.7,False
+,Apple,Smartwatch,15,Camera Malfunction,58.96,4.0,Expired
+FAIL-00027,Samsung,Smartphone,22,Water Damage,137.78,4.2,No
+FAIL-00028,Google,Tablet,6,Camera Malfunction,29.13,2.9,True
+FAIL-00029,Samsung,Laptop,11,Motherboard Failure,59.78,2.8,1
+FAIL-00030,Samsung,Smartphone,33,Motherboard Failure,197.12,1.8,1
+FAIL-00031,Google,Router,13,Overheating,5.0,3.6,0
+FAIL-00032,Samsung,Router,42,Button Unresponsive,153.38,3.0,No
+FAIL-00033,Samsung,Smartwatch,32,Overheating,13.15,4.6,0
+FAIL-00034,Apple,Tablet,12,Motherboard Failure,110.49,1.4,Yes
+FAIL-00035,Xiaomi,Headphones,17,Motherboard Failure,79.55,3.1,False
+FAIL-00036,LG,Smartphone,1,Camera Malfunction,71.18,2.7,False
+FAIL-00037,Xiaomi,Tablet,32,Battery Degradation,398.53,4.6,False
+FAIL-00038,LG,Camera,17,Screen Damage,,4.7,Expired
+FAIL-00039,Asus,TV,6,Charging Port Failure,244.46,2.8,Expired
+FAIL-00040,Sony,Headphones,9,Speaker Malfunction,48.84,,1
+FAIL-00041,Asus,Laptop,20,Screen Damage,44.0,2.4,False
+FAIL-00042,Samsung,Smartwatch,19,Water Damage,62.72,2.9,Voided
+FAIL-00043,Asus,Smartphone,40,Button Unresponsive,170.96,3.0,Voided
+FAIL-00044,Dell,Laptop,28,Screen Damage,56.41,3.9,False
+FAIL-00045,HP,Smartwatch,42,Charging Port Failure,192.8,1.8,False
+,Samsung,Camera,2,Charging Port Failure,215.66,3.4,Yes
+FAIL-00047,Dell,Tablet,41,Speaker Malfunction,255.86,2.2,False
+FAIL-00048,Sony,Smartphone,24,Water Damage,205.69,3.0,False
+FAIL-00049,Apple,TV,8,Software Crash,174.52,4.4,Expired
+FAIL-00050,Lenovo,Tablet,25,Software Crash,126.95,1.9,Under Warranty
+FAIL-00051,Apple,Tablet,16,Water Damage,111.6,2.8,0
+FAIL-00052,Dell,Tablet,8,Screen Damage,150.53,4.2,0
+FAIL-00053,Xiaomi,TV,12,Charging Port Failure,420.83,3.4,Expired
+FAIL-00054,Dell,Laptop,30,Charging Port Failure,105.8,3.6,1
+FAIL-00055,Google,TV,27,Battery Degradation,16.45,2.3,No
+FAIL-00056,Dell,Smartphone,47,Screen Damage,31.74,3.2,0
+FAIL-00057,Google,Laptop,19,Motherboard Failure,282.38,,Expired
+FAIL-00058,Google,Smartwatch,44,Water Damage,94.66,4.0,0
+FAIL-00059,HP,Laptop,24,Charging Port Failure,169.4,1.1,False
+FAIL-00060,Dell,Tablet,33,Software Crash,95.1,2.7,0
+FAIL-00061,Sony,Headphones,33,Motherboard Failure,51.95,2.6,False
+FAIL-00062,Asus,TV,31,Speaker Malfunction,41.8,4.7,True
+FAIL-00063,Sony,Laptop,42,Charging Port Failure,143.96,3.8,False
+FAIL-00064,LG,Headphones,43,Software Crash,153.06,5.0,Expired
+FAIL-00065,Asus,Laptop,26,Speaker Malfunction,138.86,3.5,0
+FAIL-00066,Lenovo,Router,7,Motherboard Failure,275.98,3.2,Expired
+FAIL-00067,Samsung,Camera,46,Software Crash,132.14,3.4,Under Warranty
+FAIL-00068,Google,Smartwatch,28,Screen Damage,26.6,5.0,True
+FAIL-00069,Google,TV,25,Speaker Malfunction,124.74,3.4,False
+FAIL-00070,Sony,Router,42,Speaker Malfunction,77.6,4.4,Voided
+FAIL-00071,Google,Router,33,Software Crash,73.23,4.1,Voided
+FAIL-00072,HP,TV,39,Button Unresponsive,444.17,5.0,No
+FAIL-00073,LG,Laptop,16,Motherboard Failure,113.25,3.7,0
+FAIL-00074,Lenovo,Camera,17,Camera Malfunction,35.36,1.0,Yes
+FAIL-00075,Apple,TV,26,Charging Port Failure,158.71,4.2,0
+FAIL-00076,Google,Smartwatch,1,Speaker Malfunction,26.97,2.8,Expired
+FAIL-00077,Lenovo,Tablet,25,Speaker Malfunction,37.17,4.2,Under Warranty
+FAIL-00078,Asus,Smartphone,39,Screen Damage,59.05,5.0,0
+FAIL-00079,Lenovo,TV,3,Software Crash,62.14,1.8,True
+,Lenovo,Headphones,29,Screen Damage,93.64,5.0,True
+FAIL-00081,HP,Smartwatch,21,Screen Damage,35.85,3.1,Yes
+FAIL-00082,Apple,Tablet,23,Software Crash,87.46,3.8,Under Warranty
+FAIL-00083,Xiaomi,Headphones,19,Water Damage,236.97,3.2,Under Warranty
+FAIL-00084,Sony,Headphones,4,Screen Damage,165.29,3.4,Yes
+FAIL-00085,Lenovo,Camera,28,Software Crash,173.87,3.3,No
+FAIL-00086,Dell,Laptop,35,Camera Malfunction,68.76,5.0,Yes
+FAIL-00087,Google,TV,37,Battery Degradation,233.45,3.7,0
+FAIL-00088,Xiaomi,Tablet,43,Motherboard Failure,136.65,2.5,Under Warranty
+FAIL-00089,Google,Router,8,Speaker Malfunction,293.94,2.1,0
+FAIL-00090,LG,Laptop,41,Charging Port Failure,360.19,3.2,True
+FAIL-00091,Lenovo,TV,11,Battery Degradation,144.37,3.8,True
+FAIL-00092,Dell,TV,36,Charging Port Failure,163.59,2.4,Voided
+FAIL-00093,LG,Camera,35,Speaker Malfunction,20.08,1.9,False
+FAIL-00094,Xiaomi,Router,24,Battery Degradation,127.46,4.4,No
+FAIL-00095,Asus,TV,13,Speaker Malfunction,55.12,4.1,False
+FAIL-00096,HP,TV,20,Speaker Malfunction,74.35,4.2,Voided
+FAIL-00097,HP,Laptop,36,Button Unresponsive,91.22,2.5,Under Warranty
+FAIL-00098,Asus,Headphones,19,Screen Damage,55.6,3.2,Expired
+FAIL-00099,Google,Tablet,12,Charging Port Failure,242.66,1.9,Yes
+FAIL-00100,Sony,Router,23,Screen Damage,86.2,3.5,Yes
+FAIL-00101,Sony,Smartphone,39,Charging Port Failure,140.76,5.0,True
+FAIL-00102,Asus,Smartphone,47,Overheating,149.38,2.6,Under Warranty
+FAIL-00103,LG,Laptop,38,Button Unresponsive,133.31,2.6,0
+FAIL-00104,Google,Camera,27,Speaker Malfunction,77.65,3.5,True
+FAIL-00105,Asus,Smartphone,19,Camera Malfunction,223.39,3.5,No
+FAIL-00106,Samsung,Tablet,17,Software Crash,65.9,4.7,Under Warranty
+FAIL-00107,Asus,Router,44,Charging Port Failure,296.3,2.9,Yes
+FAIL-00108,Xiaomi,Laptop,28,Software Crash,111.63,4.1,Voided
+FAIL-00109,LG,Camera,41,Screen Damage,187.53,2.0,False
+FAIL-00110,Sony,Laptop,25,Battery Degradation,186.75,3.4,Under Warranty
+FAIL-00111,Dell,Router,37,Screen Damage,113.04,2.7,True
+FAIL-00112,Google,Router,47,Speaker Malfunction,130.77,2.7,No
+FAIL-00113,Asus,Headphones,3,Battery Degradation,344.13,5.0,No
+FAIL-00114,Asus,Smartphone,8,Charging Port Failure,57.95,1.9,Yes
+FAIL-00115,Xiaomi,Headphones,28,Overheating,299.31,3.6,0
+FAIL-00116,HP,Camera,33,Water Damage,346.94,1.5,1
+,Xiaomi,Headphones,13,Motherboard Failure,177.46,4.0,False
+FAIL-00118,Samsung,Camera,2,Button Unresponsive,281.9,3.4,Yes
+FAIL-00119,LG,TV,5,Camera Malfunction,220.35,4.5,True
+FAIL-00120,Google,Tablet,32,Charging Port Failure,77.77,,True
+FAIL-00121,Asus,Smartwatch,25,Overheating,65.12,3.5,Voided
+FAIL-00122,Samsung,Router,34,Screen Damage,136.44,3.4,Under Warranty
+FAIL-00123,Dell,Camera,5,Speaker Malfunction,112.43,3.3,True
+FAIL-00124,Asus,Tablet,37,Screen Damage,67.05,4.7,Voided
+FAIL-00125,Google,Headphones,9,Battery Degradation,33.1,3.8,Voided
+FAIL-00126,Xiaomi,Tablet,32,Speaker Malfunction,111.87,2.7,False
+FAIL-00127,Lenovo,Router,3,Water Damage,239.16,3.3,Expired
+FAIL-00128,Lenovo,Smartphone,5,Water Damage,71.88,5.0,True
+FAIL-00129,Sony,Router,37,Battery Degradation,283.78,4.2,Under Warranty
+,Xiaomi,Laptop,38,Button Unresponsive,129.49,3.3,True
+FAIL-00131,Sony,Laptop,18,Speaker Malfunction,40.31,1.0,Voided
+FAIL-00132,HP,Camera,38,Water Damage,,3.1,True
+FAIL-00133,Dell,Smartwatch,42,Screen Damage,22.36,3.1,0
+FAIL-00134,Samsung,Router,34,Overheating,27.79,4.5,Voided
+FAIL-00135,Dell,TV,43,Water Damage,102.22,3.1,0
+FAIL-00136,Sony,Tablet,16,Overheating,43.81,3.7,No
+FAIL-00137,Xiaomi,Tablet,3,Software Crash,115.62,4.4,True
+FAIL-00138,Xiaomi,Headphones,19,Button Unresponsive,75.6,4.3,Under Warranty
+FAIL-00139,Dell,Camera,22,Charging Port Failure,30.77,3.0,True
+FAIL-00140,Xiaomi,Laptop,14,Software Crash,38.87,1.9,0
+,Dell,Smartphone,47,Motherboard Failure,63.87,3.4,Voided
+FAIL-00142,Apple,Router,17,Charging Port Failure,197.29,2.5,Expired
+FAIL-00143,Asus,Headphones,15,Overheating,191.18,3.3,No
+FAIL-00144,Xiaomi,Smartphone,28,Camera Malfunction,68.09,1.0,1
+FAIL-00145,Lenovo,Tablet,14,Software Crash,199.15,3.7,Under Warranty
+FAIL-00146,Google,Headphones,45,Overheating,85.13,4.2,Voided
+FAIL-00147,Dell,TV,25,Screen Damage,59.94,3.8,True
+,Lenovo,TV,17,Screen Damage,66.92,2.0,0
+FAIL-00149,Dell,Camera,17,Water Damage,85.7,1.0,No
+FAIL-00150,Google,TV,41,Camera Malfunction,54.55,3.2,Expired
+,Dell,Camera,34,Screen Damage,,4.7,Under Warranty
+FAIL-00152,Samsung,Laptop,42,Software Crash,54.46,1.7,False
+FAIL-00153,Google,Camera,34,Camera Malfunction,111.08,1.4,Under Warranty
+FAIL-00154,Asus,Camera,33,Charging Port Failure,95.93,1.0,Yes
+FAIL-00155,LG,TV,30,Screen Damage,116.02,2.3,1
+FAIL-00156,Lenovo,Headphones,36,Software Crash,190.92,3.4,No
+FAIL-00157,LG,Smartphone,30,Battery Degradation,158.29,2.1,1
+FAIL-00158,Samsung,Smartwatch,15,Camera Malfunction,21.18,5.0,Expired
+FAIL-00159,Asus,Smartphone,5,Charging Port Failure,71.8,2.1,Under Warranty
+FAIL-00160,Samsung,Smartphone,33,Overheating,130.64,5.0,Yes
+FAIL-00161,Apple,Tablet,14,Charging Port Failure,172.93,1.4,Yes
+FAIL-00162,Samsung,Router,36,Speaker Malfunction,200.97,1.3,1
+FAIL-00163,Asus,Smartphone,10,Button Unresponsive,368.42,5.0,Voided
+FAIL-00164,Xiaomi,Camera,40,Motherboard Failure,69.55,4.0,No
+FAIL-00165,Samsung,TV,17,Camera Malfunction,106.23,2.1,Under Warranty
+FAIL-00166,Google,TV,35,Motherboard Failure,166.28,3.0,False
+FAIL-00167,Samsung,Smartwatch,44,Motherboard Failure,177.94,3.0,True
+FAIL-00168,Lenovo,Camera,34,Screen Damage,156.96,4.9,1
+FAIL-00169,Sony,Router,8,Screen Damage,161.51,4.0,No
+FAIL-00170,HP,Tablet,35,Button Unresponsive,147.55,2.7,Yes
+FAIL-00171,Samsung,Camera,26,Water Damage,91.0,3.9,0
+FAIL-00172,Asus,Headphones,18,Water Damage,92.72,4.6,No
+FAIL-00173,LG,Laptop,38,Water Damage,9.06,4.9,False
+,Lenovo,Smartphone,17,Camera Malfunction,93.52,4.1,Voided
+FAIL-00175,HP,TV,40,Battery Degradation,133.03,1.5,Under Warranty
+FAIL-00176,Sony,Smartphone,3,Screen Damage,29.26,4.5,False
+FAIL-00177,HP,Headphones,15,Water Damage,110.96,4.4,No
+FAIL-00178,Apple,Laptop,27,Charging Port Failure,76.61,3.6,True
+FAIL-00179,Dell,Smartwatch,37,Button Unresponsive,76.01,3.6,No
+,Asus,Router,2,Button Unresponsive,156.03,3.6,Voided
+FAIL-00181,Apple,Smartwatch,38,Charging Port Failure,10.36,3.9,Expired
+FAIL-00182,Samsung,Smartphone,15,Speaker Malfunction,79.38,3.6,0
+FAIL-00183,Google,TV,12,Screen Damage,260.3,,0
+FAIL-00184,Samsung,TV,27,Camera Malfunction,45.71,2.6,0
+FAIL-00185,Samsung,Camera,38,Battery Degradation,81.84,1.6,1
+FAIL-00186,HP,Laptop,43,Motherboard Failure,136.55,2.0,No
+FAIL-00187,Lenovo,Headphones,25,Water Damage,199.27,2.2,Expired
+FAIL-00188,Samsung,Smartwatch,44,Water Damage,330.82,3.8,1
+FAIL-00189,LG,Laptop,8,Overheating,242.66,3.9,Voided
+FAIL-00190,Samsung,Tablet,9,Speaker Malfunction,299.94,2.6,True
+FAIL-00191,Asus,TV,22,Water Damage,68.04,2.7,Under Warranty
+FAIL-00192,Dell,Smartphone,23,Water Damage,475.62,3.8,False
+FAIL-00193,HP,Headphones,9,Screen Damage,58.57,3.9,No
+FAIL-00194,Google,Smartphone,26,Speaker Malfunction,47.83,1.4,Expired
+FAIL-00195,Apple,Router,11,Screen Damage,106.72,4.1,1
+FAIL-00196,Apple,Smartwatch,27,Speaker Malfunction,28.46,2.9,True
+FAIL-00197,Dell,Camera,24,Motherboard Failure,39.85,3.5,1
+FAIL-00198,HP,Laptop,33,Water Damage,225.97,1.2,No
+FAIL-00199,Asus,Tablet,28,Water Damage,118.55,1.6,No
+FAIL-00200,Lenovo,Tablet,41,Camera Malfunction,91.37,2.0,No
+FAIL-00201,Sony,Laptop,40,Motherboard Failure,483.11,3.3,False
+FAIL-00202,LG,TV,23,Speaker Malfunction,263.08,2.8,Expired
+FAIL-00203,Samsung,Smartphone,30,Water Damage,482.37,2.0,Under Warranty
+FAIL-00204,Asus,Tablet,14,Speaker Malfunction,132.37,5.0,Yes
+FAIL-00205,Xiaomi,Headphones,30,Speaker Malfunction,40.55,3.4,Expired
+FAIL-00206,Xiaomi,Smartwatch,29,Water Damage,121.24,3.0,True
+FAIL-00207,Google,Camera,19,Overheating,43.4,5.0,Expired
+FAIL-00208,Xiaomi,TV,28,Button Unresponsive,245.04,1.0,No
+FAIL-00209,Samsung,Tablet,23,Charging Port Failure,120.29,3.1,True
+FAIL-00210,LG,Router,33,Water Damage,319.89,3.7,Yes
+,Lenovo,Laptop,24,Water Damage,180.98,3.7,Expired
+FAIL-00212,HP,Tablet,4,Overheating,22.64,2.2,Yes
+FAIL-00213,Sony,Router,10,Speaker Malfunction,,5.0,Yes
+FAIL-00214,Sony,Camera,47,Screen Damage,28.59,4.5,Voided
+FAIL-00215,Asus,Router,3,Screen Damage,26.72,3.9,No
+FAIL-00216,Google,Smartwatch,38,Overheating,68.04,4.6,Voided
+FAIL-00217,Lenovo,Tablet,35,Screen Damage,212.05,3.2,False
+,Google,Smartphone,17,Motherboard Failure,421.85,1.0,True
+FAIL-00219,Apple,TV,2,Screen Damage,33.85,4.0,1
+FAIL-00220,Asus,TV,43,Overheating,46.34,3.0,Yes
+FAIL-00221,Xiaomi,Router,34,Overheating,24.49,3.8,Under Warranty
+FAIL-00222,Dell,Smartwatch,25,Battery Degradation,335.7,3.2,Expired
+FAIL-00223,Lenovo,Router,22,Charging Port Failure,134.33,4.3,Yes
+FAIL-00224,Apple,TV,7,Charging Port Failure,240.09,3.5,No
+FAIL-00225,Xiaomi,Camera,46,Water Damage,85.83,3.4,Under Warranty
+FAIL-00226,Google,Headphones,26,Screen Damage,194.09,3.1,0
+FAIL-00227,Google,Headphones,40,Water Damage,50.81,5.0,No
+FAIL-00228,Asus,Camera,22,Overheating,55.34,4.0,True
+FAIL-00229,HP,Camera,20,Charging Port Failure,136.89,2.9,Yes
+,Sony,Smartphone,45,Overheating,145.6,2.0,True
+FAIL-00231,HP,TV,9,Motherboard Failure,127.4,2.8,Yes
+FAIL-00232,HP,Router,43,Screen Damage,51.04,5.0,Under Warranty
+FAIL-00233,LG,Laptop,37,Battery Degradation,213.8,2.5,Under Warranty
+FAIL-00234,Dell,Headphones,17,Speaker Malfunction,106.01,3.9,Expired
+FAIL-00235,Xiaomi,Smartwatch,16,Screen Damage,146.15,3.9,Under Warranty
+FAIL-00236,Xiaomi,Laptop,23,Water Damage,195.66,4.7,1
+FAIL-00237,Dell,Tablet,18,Overheating,107.32,4.1,1
+FAIL-00238,Sony,Smartwatch,14,Speaker Malfunction,123.33,2.3,Yes
+FAIL-00239,Google,Tablet,8,Camera Malfunction,170.43,3.2,No
+FAIL-00240,Xiaomi,Camera,30,Motherboard Failure,177.67,4.7,No
+FAIL-00241,Xiaomi,TV,39,Overheating,5.0,1.7,False
+FAIL-00242,Lenovo,Smartphone,45,Screen Damage,158.3,2.1,False
+FAIL-00243,LG,TV,23,Button Unresponsive,252.82,3.7,Voided
+FAIL-00244,Google,Headphones,29,Overheating,16.6,3.4,Voided
+FAIL-00245,Asus,Tablet,45,Overheating,319.38,3.3,1
+FAIL-00246,Apple,Laptop,32,Battery Degradation,224.02,3.2,Voided
+FAIL-00247,Apple,Router,16,Button Unresponsive,72.37,1.3,Voided
+FAIL-00248,Lenovo,Headphones,5,Speaker Malfunction,20.85,3.2,No
+FAIL-00249,Xiaomi,Smartwatch,30,Water Damage,101.32,3.9,Under Warranty
+FAIL-00250,HP,Camera,1,Overheating,303.24,2.2,1
+FAIL-00251,Samsung,Headphones,37,Speaker Malfunction,90.93,3.0,Expired
+FAIL-00252,Asus,Camera,46,Software Crash,57.04,3.1,Under Warranty
+FAIL-00253,LG,Tablet,8,Speaker Malfunction,116.51,4.5,False
+FAIL-00254,Samsung,Camera,45,Button Unresponsive,304.38,3.1,True
+FAIL-00255,Apple,Headphones,41,Speaker Malfunction,,2.5,True
+FAIL-00256,Sony,Headphones,5,Water Damage,240.48,3.3,0
+FAIL-00257,LG,TV,20,Button Unresponsive,84.09,1.9,Voided
+FAIL-00258,Dell,Laptop,17,Overheating,142.6,2.8,No
+FAIL-00259,HP,Tablet,47,Software Crash,101.44,4.4,False
+FAIL-00260,HP,Router,28,Button Unresponsive,69.39,3.2,True
+FAIL-00261,Asus,TV,42,Overheating,162.72,4.4,0
+FAIL-00262,HP,Router,34,Camera Malfunction,,1.8,Voided
+FAIL-00263,Samsung,Camera,5,Camera Malfunction,115.78,2.5,Voided
+FAIL-00264,Apple,Router,13,Charging Port Failure,204.08,3.2,Expired
+,Asus,Camera,40,Overheating,177.71,5.0,Expired
+FAIL-00266,Apple,Router,6,Water Damage,228.76,3.3,0
+FAIL-00267,Asus,Router,41,Battery Degradation,40.91,2.4,Under Warranty
+FAIL-00268,Xiaomi,Camera,36,Water Damage,267.81,3.9,Under Warranty
+FAIL-00269,Dell,Router,43,Software Crash,108.62,3.8,Expired
+FAIL-00270,Dell,Headphones,42,Software Crash,84.3,2.3,True
+FAIL-00271,Dell,Headphones,31,Screen Damage,57.82,4.1,False
+FAIL-00272,Sony,Headphones,13,Battery Degradation,128.41,3.3,Voided
+FAIL-00273,Dell,Router,31,Software Crash,94.83,3.4,Expired
+FAIL-00274,Dell,Tablet,7,Screen Damage,162.15,3.3,Expired
+FAIL-00275,LG,Smartphone,15,Screen Damage,127.02,3.6,0
+FAIL-00276,Sony,Smartphone,27,Button Unresponsive,157.2,2.5,Under Warranty
+FAIL-00277,Xiaomi,Smartwatch,1,Charging Port Failure,70.47,5.0,1
+FAIL-00278,Asus,Smartwatch,12,Button Unresponsive,101.6,1.0,Yes
+FAIL-00279,Sony,Smartphone,23,Motherboard Failure,81.87,1.8,True
+FAIL-00280,Dell,Smartphone,29,Battery Degradation,98.05,4.4,Voided
+FAIL-00281,Dell,Router,27,Button Unresponsive,257.44,3.7,False
+FAIL-00282,Xiaomi,Headphones,37,Software Crash,133.15,1.5,No
+FAIL-00283,Sony,Smartphone,3,Water Damage,64.32,4.5,Voided
+FAIL-00284,Lenovo,Camera,34,Button Unresponsive,51.79,3.3,1
+,Sony,Router,12,Water Damage,94.23,5.0,Expired
+FAIL-00286,Dell,TV,46,Charging Port Failure,23.7,5.0,Yes
+FAIL-00287,Samsung,Router,7,Charging Port Failure,6.88,3.4,Under Warranty
+FAIL-00288,Dell,Laptop,46,Charging Port Failure,180.75,1.6,1
+FAIL-00289,Sony,Router,9,Camera Malfunction,169.4,2.4,1
+FAIL-00290,Google,Smartwatch,2,Software Crash,110.83,2.7,No
+FAIL-00291,Asus,Laptop,8,Battery Degradation,17.54,2.2,False
+FAIL-00292,Sony,TV,47,Button Unresponsive,304.01,4.3,True
+FAIL-00293,Samsung,Router,33,Battery Degradation,44.14,3.5,True
+FAIL-00294,Google,Router,24,Charging Port Failure,155.03,3.4,Yes
+FAIL-00295,Asus,Laptop,15,Battery Degradation,52.65,4.9,0
+FAIL-00296,Samsung,Router,10,Battery Degradation,200.42,4.3,Voided
+FAIL-00297,Lenovo,TV,30,Motherboard Failure,119.68,3.0,True
+FAIL-00298,Google,Tablet,2,Water Damage,62.08,3.9,No
+FAIL-00299,LG,Smartphone,15,Battery Degradation,49.4,4.7,Voided
+FAIL-00300,Lenovo,Smartwatch,6,Software Crash,206.18,4.8,True
+FAIL-00301,Samsung,Smartphone,41,Motherboard Failure,289.09,3.6,Yes
+FAIL-00302,Xiaomi,Smartphone,20,Software Crash,177.66,3.3,Yes
+FAIL-00303,Apple,Tablet,22,Button Unresponsive,209.34,3.6,Voided
+FAIL-00304,Asus,TV,42,Software Crash,403.09,3.9,Voided
+FAIL-00305,Lenovo,Headphones,12,Charging Port Failure,295.88,2.8,Yes
+,Sony,Camera,46,Button Unresponsive,150.49,3.8,True
+FAIL-00307,Lenovo,TV,32,Motherboard Failure,71.25,5.0,0
+FAIL-00308,Xiaomi,Smartwatch,22,Software Crash,151.71,2.7,Voided
+FAIL-00309,Apple,Camera,28,Motherboard Failure,605.28,2.6,False
+FAIL-00310,HP,Laptop,15,Speaker Malfunction,130.26,4.4,1
+FAIL-00311,Dell,Camera,31,Camera Malfunction,103.17,3.6,Yes
+FAIL-00312,Google,Smartwatch,28,Speaker Malfunction,219.6,3.4,Expired
+FAIL-00313,Apple,Smartwatch,36,Software Crash,221.63,4.9,No
+FAIL-00314,Asus,Smartwatch,15,Motherboard Failure,27.14,1.4,Expired
+FAIL-00315,Google,TV,12,Charging Port Failure,71.3,4.6,Voided
+FAIL-00316,Xiaomi,TV,33,Software Crash,101.92,3.7,1
+FAIL-00317,Sony,Smartphone,23,Charging Port Failure,134.76,3.5,False
+FAIL-00318,Sony,Smartwatch,37,Water Damage,23.87,3.1,Expired
+FAIL-00319,HP,Headphones,47,Speaker Malfunction,291.96,5.0,True
+FAIL-00320,Sony,Router,39,Overheating,84.84,2.0,False
+FAIL-00321,Samsung,Smartphone,2,Battery Degradation,319.91,4.9,0
+FAIL-00322,Sony,Smartphone,23,Software Crash,26.74,2.9,False
+,Asus,Router,14,Speaker Malfunction,70.18,,Yes
+,Google,Headphones,41,Button Unresponsive,26.72,2.7,Voided
+FAIL-00325,Sony,Laptop,1,Screen Damage,61.52,1.8,False
+FAIL-00326,HP,Headphones,43,Motherboard Failure,196.78,4.5,No
+FAIL-00327,LG,Headphones,44,Screen Damage,227.85,3.0,Yes
+FAIL-00328,Apple,Smartphone,20,Overheating,106.23,3.2,No
+FAIL-00329,Asus,Laptop,20,Button Unresponsive,124.68,2.7,Yes
+FAIL-00330,Asus,Router,37,Charging Port Failure,97.14,3.7,Yes
+,Google,Smartphone,14,Overheating,54.19,5.0,1
+FAIL-00332,Lenovo,Laptop,43,Charging Port Failure,117.65,3.6,Under Warranty
+FAIL-00333,Google,TV,43,Motherboard Failure,385.24,3.0,Under Warranty
+FAIL-00334,HP,Smartphone,45,Screen Damage,62.03,3.8,0
+FAIL-00335,Asus,Camera,8,Water Damage,78.47,2.5,Yes
+FAIL-00336,LG,TV,47,Button Unresponsive,199.54,3.7,0
+FAIL-00337,Samsung,Headphones,10,Software Crash,127.75,3.4,No
+FAIL-00338,Sony,Camera,27,Water Damage,,3.7,1
+FAIL-00339,HP,Headphones,19,Screen Damage,195.84,5.0,Under Warranty
+FAIL-00340,Google,Camera,2,Screen Damage,106.82,3.6,Yes
+FAIL-00341,HP,Camera,9,Battery Degradation,91.87,2.6,Voided
+FAIL-00342,Google,Smartwatch,34,Camera Malfunction,22.88,2.2,False
+FAIL-00343,Dell,Headphones,6,Speaker Malfunction,190.03,2.8,Under Warranty
+FAIL-00344,Xiaomi,Laptop,7,Water Damage,36.5,1.4,Voided
+FAIL-00345,Asus,Smartwatch,29,Speaker Malfunction,,2.9,No
+FAIL-00346,Asus,Camera,44,Water Damage,115.45,2.9,True
+FAIL-00347,Asus,Tablet,14,Charging Port Failure,64.53,5.0,1
+FAIL-00348,Sony,Camera,26,Water Damage,24.45,3.4,Voided
+FAIL-00349,LG,TV,43,Motherboard Failure,177.5,3.8,Voided
+FAIL-00350,Asus,Smartwatch,43,Camera Malfunction,92.54,,False
+FAIL-00351,Xiaomi,Smartwatch,15,Speaker Malfunction,104.24,1.6,Voided
+FAIL-00352,Lenovo,Router,14,Overheating,22.65,3.1,Voided
+FAIL-00353,Lenovo,Laptop,27,Speaker Malfunction,116.8,4.0,True
+FAIL-00354,Lenovo,Smartphone,42,Water Damage,287.68,4.1,False
+FAIL-00355,LG,TV,4,Overheating,119.66,4.6,Yes
+FAIL-00356,HP,Camera,44,Screen Damage,120.86,1.7,Yes
+FAIL-00357,Google,Smartwatch,42,Speaker Malfunction,57.19,3.0,1
+FAIL-00358,Google,Tablet,44,Water Damage,122.58,2.7,Yes
+FAIL-00359,Samsung,Laptop,22,Overheating,116.05,3.2,1
+FAIL-00360,Xiaomi,TV,9,Speaker Malfunction,45.67,3.7,No
+FAIL-00361,Dell,Smartphone,42,Screen Damage,90.91,4.0,Yes
+FAIL-00362,Sony,Smartwatch,37,Button Unresponsive,224.58,2.2,Under Warranty
+FAIL-00363,Xiaomi,Smartwatch,39,Motherboard Failure,65.37,3.5,Under Warranty
+FAIL-00364,Asus,Smartwatch,33,Speaker Malfunction,42.04,2.9,0
+FAIL-00365,Samsung,Laptop,44,Button Unresponsive,85.41,3.7,Under Warranty
+FAIL-00366,Xiaomi,TV,37,Camera Malfunction,245.37,5.0,0
+FAIL-00367,Xiaomi,Tablet,10,Charging Port Failure,183.62,1.7,No
+FAIL-00368,Samsung,Tablet,25,Water Damage,58.19,5.0,Under Warranty
+FAIL-00369,Lenovo,Camera,39,Overheating,221.05,2.6,True
+FAIL-00370,Sony,Tablet,38,Speaker Malfunction,24.68,3.8,Voided
+FAIL-00371,Apple,TV,40,Battery Degradation,232.61,5.0,True
+FAIL-00372,Google,Router,33,Motherboard Failure,66.76,1.9,True
+,Samsung,Smartphone,2,Software Crash,74.49,3.4,Voided
+FAIL-00374,Xiaomi,Router,8,Button Unresponsive,141.37,4.1,False
+FAIL-00375,HP,Smartphone,3,Speaker Malfunction,34.54,4.2,False
+FAIL-00376,LG,Headphones,36,Battery Degradation,257.54,4.0,True
+FAIL-00377,Samsung,Smartwatch,42,Software Crash,103.13,2.2,1
+FAIL-00378,Asus,Tablet,17,Software Crash,8.92,2.7,Expired
+FAIL-00379,Asus,Tablet,40,Water Damage,60.9,4.1,Voided
+FAIL-00380,Samsung,Tablet,20,Motherboard Failure,61.13,3.4,Yes
+FAIL-00381,Sony,Smartwatch,33,Overheating,125.23,5.0,1
+FAIL-00382,Xiaomi,Tablet,14,Camera Malfunction,89.81,2.8,Voided
+FAIL-00383,Samsung,Camera,41,Button Unresponsive,18.84,3.8,Voided
+FAIL-00384,Xiaomi,TV,23,Camera Malfunction,152.99,2.6,Yes
+FAIL-00385,Xiaomi,TV,37,Screen Damage,114.16,1.0,False
+FAIL-00386,Xiaomi,Headphones,38,Water Damage,79.76,4.5,Voided
+FAIL-00387,Xiaomi,TV,30,Battery Degradation,63.69,3.7,Yes
+,Samsung,Tablet,14,Speaker Malfunction,98.26,2.4,True
+FAIL-00389,Sony,Headphones,2,Overheating,181.12,3.3,Voided
+FAIL-00390,Sony,Smartphone,33,Motherboard Failure,109.96,4.1,Voided
+FAIL-00391,Samsung,Laptop,46,Battery Degradation,112.85,1.8,Expired
+FAIL-00392,Xiaomi,Smartphone,25,Battery Degradation,58.41,3.6,1
+FAIL-00393,Sony,Router,4,Screen Damage,158.99,3.3,Expired
+FAIL-00394,HP,TV,13,Charging Port Failure,182.65,2.7,Under Warranty
+FAIL-00395,Sony,Laptop,43,Button Unresponsive,290.18,4.5,Yes
+FAIL-00396,LG,Tablet,5,Motherboard Failure,95.4,4.8,True
+FAIL-00397,Samsung,Camera,11,Water Damage,173.73,4.7,0
+FAIL-00398,Samsung,Smartwatch,23,Button Unresponsive,71.86,2.7,Voided
+FAIL-00399,Dell,Smartwatch,46,Button Unresponsive,138.67,2.5,False
+FAIL-00400,LG,Router,4,Motherboard Failure,36.65,3.9,No
+FAIL-00401,Apple,TV,29,Water Damage,158.14,5.0,Under Warranty
+,Google,Tablet,37,Speaker Malfunction,101.79,4.3,No
+FAIL-00403,Apple,Smartphone,7,Motherboard Failure,16.27,5.0,False
+FAIL-00404,Lenovo,Camera,22,Screen Damage,93.99,2.0,False
+FAIL-00405,Samsung,Smartwatch,21,Overheating,72.92,3.6,False
+FAIL-00406,Samsung,Headphones,1,Motherboard Failure,207.49,2.7,Expired
+FAIL-00407,Xiaomi,Smartphone,18,Charging Port Failure,32.4,2.4,Under Warranty
+FAIL-00408,Sony,Router,21,Water Damage,39.9,3.2,False
+FAIL-00409,HP,Tablet,18,Charging Port Failure,,2.7,No
+FAIL-00410,Dell,Laptop,38,Charging Port Failure,157.63,3.1,No
+FAIL-00411,Asus,Tablet,17,Water Damage,154.61,3.4,Under Warranty
+,Samsung,Smartwatch,29,Button Unresponsive,140.83,3.0,Yes
+FAIL-00413,Xiaomi,TV,40,Motherboard Failure,398.26,2.5,Under Warranty
+FAIL-00414,Lenovo,Smartwatch,22,Water Damage,256.19,4.9,Expired
+FAIL-00415,Samsung,TV,24,Screen Damage,109.55,3.5,False
+FAIL-00416,Google,Smartphone,8,Motherboard Failure,132.57,2.7,No
+FAIL-00417,Dell,TV,24,Screen Damage,7.51,3.4,False
+FAIL-00418,Dell,Smartwatch,36,Speaker Malfunction,242.04,2.5,1
+FAIL-00419,LG,Smartwatch,28,Overheating,,1.2,Yes
+FAIL-00420,Apple,TV,32,Battery Degradation,101.99,2.4,0
+FAIL-00421,Google,Smartwatch,28,Motherboard Failure,126.88,3.5,True
+FAIL-00422,Dell,Laptop,9,Battery Degradation,37.5,2.6,Expired
+FAIL-00423,HP,Router,4,Screen Damage,173.27,4.5,No
+FAIL-00424,Asus,Smartphone,10,Motherboard Failure,67.1,4.2,Under Warranty
+FAIL-00425,Lenovo,TV,13,Water Damage,289.83,3.8,True
+FAIL-00426,Asus,Laptop,34,Overheating,84.67,2.3,No
+FAIL-00427,Google,TV,9,Software Crash,46.33,1.0,True
+FAIL-00428,Sony,Headphones,25,Camera Malfunction,75.09,2.4,Yes
+,LG,TV,44,Motherboard Failure,130.15,3.0,False
+FAIL-00430,Sony,Smartphone,35,Motherboard Failure,39.11,4.4,True
+FAIL-00431,Samsung,Tablet,12,Screen Damage,98.85,3.5,Yes
+FAIL-00432,LG,Camera,21,Water Damage,35.91,3.5,No
+FAIL-00433,Apple,Laptop,22,Software Crash,56.89,4.2,True
+FAIL-00434,HP,Laptop,13,Battery Degradation,104.44,3.1,True
+FAIL-00435,Lenovo,Router,27,Battery Degradation,110.91,3.8,0
+FAIL-00436,Sony,Headphones,44,Charging Port Failure,,5.0,True
+FAIL-00437,LG,Headphones,3,Speaker Malfunction,165.05,1.3,0
+FAIL-00438,Lenovo,Tablet,39,Motherboard Failure,215.85,3.4,Expired
+FAIL-00439,Google,Smartphone,8,Motherboard Failure,92.7,3.2,1
+FAIL-00440,Asus,TV,5,Motherboard Failure,85.33,3.9,Voided
+FAIL-00441,Dell,Smartphone,42,Speaker Malfunction,35.91,4.4,False
+FAIL-00442,Sony,Laptop,46,Software Crash,39.79,3.7,Expired
+FAIL-00443,Apple,Smartwatch,13,Camera Malfunction,307.24,5.0,0
+FAIL-00444,Sony,Smartwatch,12,Camera Malfunction,59.19,3.9,1
+FAIL-00445,Apple,TV,20,Camera Malfunction,53.86,2.7,Under Warranty
+,Xiaomi,Headphones,19,Overheating,321.59,2.8,True
+FAIL-00447,Apple,Router,35,Battery Degradation,147.49,2.2,1
+FAIL-00448,Sony,TV,39,Battery Degradation,237.43,2.6,Yes
+FAIL-00449,Samsung,TV,7,Screen Damage,409.23,2.9,1
+FAIL-00450,HP,Headphones,16,Water Damage,183.62,2.1,Under Warranty
+FAIL-00451,Xiaomi,TV,24,Overheating,218.67,3.9,False
+FAIL-00452,LG,Tablet,19,Motherboard Failure,57.43,3.2,Voided
+FAIL-00453,Apple,Camera,45,Camera Malfunction,163.75,2.7,Yes
+FAIL-00454,Asus,Smartwatch,45,Camera Malfunction,80.2,2.2,No
+FAIL-00455,LG,TV,18,Water Damage,70.71,3.0,Under Warranty
+FAIL-00456,HP,Router,47,Battery Degradation,47.27,5.0,Voided
+FAIL-00457,Samsung,Smartphone,47,Battery Degradation,94.44,2.1,0
+FAIL-00458,Lenovo,Router,11,Motherboard Failure,138.79,1.7,1
+FAIL-00459,Asus,Smartwatch,3,Overheating,74.07,4.0,True
+FAIL-00460,HP,Headphones,45,Screen Damage,81.55,3.8,No
+FAIL-00461,Samsung,Laptop,37,Water Damage,58.41,2.7,True
+FAIL-00462,Asus,Camera,39,Overheating,124.03,5.0,Yes
+FAIL-00463,Google,Headphones,6,Charging Port Failure,78.55,2.7,Voided
+,Xiaomi,Tablet,31,Battery Degradation,85.96,2.8,1
+,Asus,Router,24,Software Crash,110.51,2.1,No
+FAIL-00466,Samsung,Router,35,Screen Damage,53.61,2.0,Voided
+FAIL-00467,Dell,Laptop,25,Button Unresponsive,16.44,3.2,0
+FAIL-00468,Xiaomi,Smartphone,43,Charging Port Failure,61.23,1.0,True
+FAIL-00469,Apple,Tablet,7,Screen Damage,201.22,4.1,No
+FAIL-00470,Asus,Smartwatch,11,Button Unresponsive,53.68,4.0,Yes
+FAIL-00471,Google,Router,42,Camera Malfunction,120.12,3.8,Expired
+FAIL-00472,Apple,Tablet,37,Screen Damage,249.5,4.1,True
+FAIL-00473,LG,Tablet,26,Battery Degradation,37.43,1.8,0
+FAIL-00474,Sony,Headphones,21,Water Damage,45.04,2.3,No
+FAIL-00475,Dell,Router,4,Battery Degradation,88.09,3.5,False
+FAIL-00476,Asus,Laptop,33,Screen Damage,70.23,2.9,No
+FAIL-00477,Lenovo,Headphones,22,Motherboard Failure,124.96,1.7,True
+,Lenovo,Tablet,34,Camera Malfunction,163.57,3.7,0
+FAIL-00479,LG,Smartphone,34,Speaker Malfunction,,5.0,Voided
+FAIL-00480,Dell,Headphones,12,Charging Port Failure,91.94,4.7,True
+FAIL-00481,LG,Tablet,10,Charging Port Failure,116.74,3.2,True
+FAIL-00482,Asus,Laptop,32,Software Crash,278.98,2.7,True
+FAIL-00483,Google,TV,46,Battery Degradation,50.62,2.1,False
+FAIL-00484,Lenovo,Tablet,14,Button Unresponsive,154.05,3.5,Yes
+FAIL-00485,Apple,Smartwatch,26,Battery Degradation,109.4,2.2,True
+FAIL-00486,HP,Router,3,Button Unresponsive,121.68,3.0,0
+FAIL-00487,HP,Router,6,Camera Malfunction,630.63,1.0,True
+FAIL-00488,HP,TV,43,Overheating,46.66,1.2,Voided
+FAIL-00489,Lenovo,Smartphone,28,Overheating,129.27,2.2,Expired
+FAIL-00490,Dell,Camera,9,Button Unresponsive,42.82,3.3,Yes
+FAIL-00491,Xiaomi,Tablet,42,Overheating,197.46,1.8,Yes
+FAIL-00492,Dell,Camera,16,Motherboard Failure,130.36,2.9,1
+,Google,Camera,40,Camera Malfunction,156.49,2.7,No
+FAIL-00494,HP,Headphones,8,Charging Port Failure,119.51,2.1,No
+FAIL-00495,HP,Headphones,4,Charging Port Failure,150.44,3.6,Voided
+FAIL-00496,Apple,Camera,16,Water Damage,73.16,2.0,Under Warranty
+FAIL-00497,Dell,Camera,30,Motherboard Failure,108.67,1.9,0
+FAIL-00498,LG,TV,27,Software Crash,92.35,2.6,False
+FAIL-00499,HP,Headphones,5,Overheating,164.33,1.8,False
+FAIL-00500,Dell,Tablet,38,Water Damage,47.97,2.1,No
+FAIL-00501,Lenovo,TV,11,Water Damage,233.84,1.7,Voided
+FAIL-00502,Apple,Laptop,24,Speaker Malfunction,226.33,2.7,Expired
+FAIL-00503,Dell,Camera,26,Battery Degradation,214.68,2.5,Under Warranty
+FAIL-00504,Asus,Router,34,Overheating,307.57,5.0,1
+,HP,Tablet,23,Water Damage,87.6,4.3,Yes
+FAIL-00506,Sony,Tablet,11,Speaker Malfunction,80.21,2.7,No
+,Lenovo,Router,35,Motherboard Failure,138.18,2.8,Yes
+,Apple,TV,8,Button Unresponsive,,3.0,Expired
+FAIL-00509,LG,TV,25,Charging Port Failure,70.01,2.5,Under Warranty
+FAIL-00510,Samsung,Smartphone,46,Charging Port Failure,96.96,3.0,Voided
+FAIL-00511,Lenovo,Tablet,9,Water Damage,138.45,1.9,True
+FAIL-00512,Lenovo,Smartphone,33,Software Crash,195.25,1.5,Expired
+FAIL-00513,Asus,Tablet,14,Screen Damage,30.99,1.0,1
+FAIL-00514,Dell,Smartphone,30,Camera Malfunction,196.82,,Yes
+FAIL-00515,Samsung,Camera,40,Speaker Malfunction,110.66,3.0,0
+FAIL-00516,LG,Smartphone,19,Charging Port Failure,150.25,3.8,0
+FAIL-00517,Asus,Tablet,28,Motherboard Failure,201.31,4.2,No
+FAIL-00518,Samsung,Router,19,Software Crash,74.13,3.6,Expired
+,HP,Camera,36,Charging Port Failure,66.96,1.1,Under Warranty
+,Xiaomi,TV,11,Software Crash,89.43,4.0,Yes
+FAIL-00521,Asus,Router,41,Overheating,53.94,4.2,No
+FAIL-00522,Dell,Smartwatch,41,Speaker Malfunction,164.37,5.0,Voided
+FAIL-00523,Apple,Headphones,30,Water Damage,24.59,2.7,1
+FAIL-00524,Apple,Smartphone,21,Overheating,61.97,3.2,Under Warranty
+FAIL-00525,Dell,Laptop,3,Water Damage,320.75,3.1,1
+FAIL-00526,Dell,Camera,9,Speaker Malfunction,212.47,3.8,0
+FAIL-00527,Apple,Tablet,1,Screen Damage,42.97,3.1,0
+FAIL-00528,Xiaomi,Tablet,29,Camera Malfunction,275.2,2.9,0
+FAIL-00529,Sony,Router,7,Speaker Malfunction,84.82,2.6,No
+FAIL-00530,HP,Smartphone,3,Button Unresponsive,150.5,3.4,Expired
+FAIL-00531,Google,Laptop,41,Motherboard Failure,424.31,3.3,Expired
+FAIL-00532,Sony,Smartphone,25,Battery Degradation,191.98,3.4,Under Warranty
+FAIL-00533,Sony,Laptop,42,Speaker Malfunction,31.75,3.1,1
+FAIL-00534,LG,Camera,45,Motherboard Failure,464.06,2.4,Expired
+FAIL-00535,Samsung,Router,46,Speaker Malfunction,76.76,4.1,1
+FAIL-00536,Samsung,Camera,42,Motherboard Failure,,3.0,Yes
+FAIL-00537,Asus,Headphones,37,Button Unresponsive,197.09,2.6,False
+FAIL-00538,HP,Smartphone,39,Software Crash,79.94,3.3,True
+FAIL-00539,HP,Router,46,Screen Damage,63.39,1.5,No
+FAIL-00540,Dell,TV,12,Screen Damage,142.62,4.0,Yes
+FAIL-00541,Lenovo,Laptop,33,Charging Port Failure,76.88,3.4,Expired
+FAIL-00542,Xiaomi,Smartwatch,23,Water Damage,193.4,1.9,No
+FAIL-00543,Asus,Laptop,36,Speaker Malfunction,53.83,2.9,True
+FAIL-00544,Xiaomi,Smartphone,20,Button Unresponsive,96.01,4.1,Yes
+FAIL-00545,Google,Tablet,41,Camera Malfunction,126.4,3.7,Under Warranty
+FAIL-00546,Asus,TV,2,Button Unresponsive,132.15,4.2,0
+FAIL-00547,LG,Headphones,9,Motherboard Failure,209.71,3.5,1
+FAIL-00548,Lenovo,Headphones,27,Button Unresponsive,130.1,5.0,1
+FAIL-00549,LG,Smartwatch,30,Camera Malfunction,22.53,2.5,Voided
+FAIL-00550,Sony,TV,45,Screen Damage,191.01,3.0,1
+FAIL-00551,Lenovo,Headphones,31,Motherboard Failure,,3.0,Yes
+FAIL-00552,Apple,Smartwatch,21,Charging Port Failure,66.94,5.0,Under Warranty
+,Apple,Headphones,9,Software Crash,215.68,2.5,False
+FAIL-00554,Google,Smartwatch,34,Button Unresponsive,51.8,1.0,0
+FAIL-00555,Dell,Smartphone,41,Motherboard Failure,19.26,2.4,0
+FAIL-00556,Google,Smartphone,36,Battery Degradation,166.25,1.0,Voided
+FAIL-00557,Xiaomi,Smartwatch,28,Water Damage,43.61,3.0,False
+FAIL-00558,LG,Headphones,1,Speaker Malfunction,99.81,3.7,Under Warranty
+FAIL-00559,Google,Laptop,18,Motherboard Failure,31.52,4.5,Yes
+FAIL-00560,Asus,Headphones,11,Battery Degradation,229.9,1.9,1
+FAIL-00561,HP,Smartphone,34,Camera Malfunction,135.8,4.5,Voided
+FAIL-00562,HP,Smartwatch,31,Overheating,57.88,3.7,False
+FAIL-00563,Google,Camera,24,Screen Damage,163.02,3.2,1
+FAIL-00564,HP,Headphones,27,Software Crash,20.61,1.6,False
+FAIL-00565,Apple,Laptop,15,Water Damage,44.03,3.2,True
+FAIL-00566,LG,Smartphone,37,Water Damage,104.51,3.5,0
+FAIL-00567,Google,Headphones,4,Battery Degradation,113.18,3.4,False
+FAIL-00568,Xiaomi,Router,47,Battery Degradation,110.51,3.6,Voided
+,Samsung,Tablet,45,Button Unresponsive,172.87,3.8,False
+FAIL-00570,LG,Camera,42,Screen Damage,162.65,4.1,Expired
+FAIL-00571,Lenovo,Laptop,21,Overheating,37.15,2.2,Yes
+FAIL-00572,Apple,Tablet,39,Charging Port Failure,37.94,3.4,False
+FAIL-00573,Lenovo,Camera,35,Speaker Malfunction,,2.8,0
+FAIL-00574,Google,Smartphone,17,Camera Malfunction,53.13,4.4,No
+FAIL-00575,Samsung,TV,24,Button Unresponsive,38.42,3.7,No
+FAIL-00576,Dell,Router,28,Motherboard Failure,,4.0,0
+FAIL-00577,LG,Tablet,27,Motherboard Failure,134.11,3.7,False
+FAIL-00578,HP,Smartphone,12,Button Unresponsive,65.08,3.3,False
+FAIL-00579,Lenovo,Laptop,41,Charging Port Failure,102.09,1.9,Expired
+FAIL-00580,Lenovo,Tablet,44,Overheating,107.79,5.0,Under Warranty
+FAIL-00581,Sony,Smartphone,36,Button Unresponsive,52.95,2.5,True
+FAIL-00582,Dell,Laptop,15,Software Crash,184.51,3.4,True
+FAIL-00583,LG,Laptop,17,Charging Port Failure,241.15,2.8,No
+FAIL-00584,Asus,Headphones,4,Camera Malfunction,103.48,4.7,Under Warranty
+FAIL-00585,Lenovo,Tablet,8,Battery Degradation,96.77,4.4,1
+FAIL-00586,Lenovo,Headphones,32,Water Damage,59.33,2.0,Under Warranty
+FAIL-00587,Xiaomi,TV,5,Charging Port Failure,128.51,5.0,True
+FAIL-00588,Dell,Tablet,43,Button Unresponsive,93.35,5.0,Expired
+FAIL-00589,Samsung,Smartphone,21,Button Unresponsive,154.11,2.5,Yes
+FAIL-00590,LG,Smartphone,30,Button Unresponsive,198.61,4.2,Voided
+FAIL-00591,Sony,TV,7,Motherboard Failure,159.55,3.1,Expired
+FAIL-00592,Sony,Router,37,Button Unresponsive,85.25,,False
+FAIL-00593,LG,Tablet,5,Button Unresponsive,70.03,3.4,Under Warranty
+FAIL-00594,Sony,Router,35,Water Damage,124.33,3.2,Yes
+FAIL-00595,HP,Smartwatch,46,Battery Degradation,54.15,3.7,Expired
+FAIL-00596,Xiaomi,Smartphone,14,Battery Degradation,18.35,3.2,1
+FAIL-00597,Dell,Headphones,16,Camera Malfunction,169.67,3.0,False
+FAIL-00598,Asus,Laptop,2,Button Unresponsive,24.84,1.4,Voided
+FAIL-00599,HP,TV,34,Speaker Malfunction,,4.1,True
+FAIL-00600,Xiaomi,Tablet,29,Software Crash,96.85,3.4,No
